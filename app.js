@@ -165,7 +165,7 @@ for(const img of document.querySelectorAll('[data-asset]'))img.src=asset(img.dat
   const us=Intl.DateTimeFormat().resolvedOptions().timeZone, ds="本地时间",
   Lo={tracks:Object.values(tracks)}, ps=[["电话","166 1995 0882","tel:+8616619950882"]],
   $n=[["分镜","《餐桌清零法则》拆成了 33 个镜头。"],["选题","五个家居账号，25 条改拍选题。"],["工具","我给自己写了六款 AI 创作工具。"]],
-  Ao={"tapes":[{"id":"motion","t":"吴先生的家居艺术","en":"Mr. Wu’s Home","short":"吴先生","date":"2025.07 — 2026.07","field":"设计师自宅实拍","role":"选题策划、脚本、跟拍和直播场控","result":"14 条作品，累计播放 180 万+","n":1,"y":"2026","v":"motion-reset"},{"id":"product","t":"陆羊说家居","en":"Home with Lu Yang","short":"陆羊","date":"2025.07 — 2026.07","field":"家具评测与探厂","role":"栏目策划、脚本、拍摄剪辑和数据复盘","result":"61 条作品，累计播放 120 万+","n":2,"y":"2026","v":"product-p25"},{"id":"cg","t":"职场教练 Echo","en":"Career Coach Echo","short":"Echo","date":"2024.06 — 2025.06","field":"模拟面试与逐字跟练","role":"选题策划、口播脚本和拍摄剪辑","result":"半年净增粉丝 8 万+","n":3,"y":"2025","v":"cg-echo01"},{"id":"writing","t":"创作手记","en":"Field Notes","short":"手记","date":"2026","field":"家居内容策划","role":"选题研究、分镜设计、素材整理","result":"","n":4,"y":"2026","v":"writing-topics"},{"id":"code","t":"AI 创作工具","en":"AI Tools","short":"AI 工具","date":"2026","field":"独立开发","role":"产品设计、开发、演示短片","result":"","n":5,"y":"2026","v":"code-frame"},{"id":"brand","t":"影像实验室","en":"Film Lab","short":"影像实验","date":"2026","field":"空间与产品建模","role":"三维建模、材质灯光、镜头设计、交互制作","result":"","n":6,"y":"2026","v":"brand-window"}],"pieces":[{"id":"motion-reset","k":"motion","t":"餐桌清零法则","by":"抖音原片","y":"2026","image":"reset.jpg","video":"reset.mp4","portrait":true,"film":1,"side":"a"},{"id":"motion-p26","k":"motion","t":"一口气了解 9 种面料","by":"小红书截图","y":"","image":"p26.jpg","portrait":true,"film":0,"side":"a"},{"id":"motion-bloom","k":"motion","t":"瓶花手记","by":"剪辑练习","y":"","image":"bloom.jpg","video":"bloom.mp4","portrait":true,"film":1,"side":"a"},{"id":"motion-review0","k":"motion","t":"餐桌清零法则","by":"图文","y":"","image":"review0.jpg","portrait":false,"film":0,"side":"b"},{"id":"motion-review2","k":"motion","t":"一口气了解 9 种面料","by":"图文","y":"","image":"review2.jpg","portrait":false,"film":0,"side":"b"},{"id":"motion-board3","k":"motion","t":"直播记录","by":"图文","y":"","image":"board3.png","portrait":false,"film":0,"side":"b"},{"id":"product-p25","k":"product","t":"沙发从夯到拉","by":"抖音发布截图","y":"2026","image":"p25.jpg","portrait":true,"film":0,"side":"a"},{"id":"product-p24","k":"product","t":"十大弧形沙发排行榜","by":"抖音截图","y":"2026","image":"p24.jpg","portrait":true,"film":0,"side":"a"},{"id":"product-review1","k":"product","t":"好看的沙发，坐着硬，还能排第一吗？","by":"图文","y":"","image":"review1.jpg","portrait":false,"film":0,"side":"b"},{"id":"product-review3","k":"product","t":"八条作品的收藏对比","by":"图文","y":"","image":"review3.jpg","portrait":false,"film":0,"side":"b"},{"id":"product-pitch","k":"product","t":"选题库里的第一镜","by":"图文","y":"","image":"pitch.jpg","portrait":false,"film":0,"side":"b"},{"id":"cg-echo01","k":"cg","t":"高难度面试技巧","by":"抖音原片","y":"2025","image":"echo01.jpg","video":"echo01.mp4","portrait":true,"film":1,"side":"a"},{"id":"cg-echo05","k":"cg","t":"校招自我介绍","by":"抖音原片","y":"2025","image":"echo05.jpg","video":"echo05.mp4","portrait":true,"film":1,"side":"a"},{"id":"cg-echo03","k":"cg","t":"还有其他 Offer 吗？","by":"抖音原片","y":"2025","image":"echo03.jpg","video":"echo03.mp4","portrait":true,"film":1,"side":"a"},{"id":"cg-echo06","k":"cg","t":"示范回答","by":"抖音原片","y":"2024","image":"echo06.jpg","video":"echo06.mp4","portrait":true,"film":1,"side":"b"},{"id":"cg-echo07","k":"cg","t":"拆解意图","by":"抖音原片","y":"2025","image":"echo07.jpg","video":"echo07.mp4","portrait":true,"film":1,"side":"b"},{"id":"cg-practice","k":"cg","t":"现场跟练","by":"抖音原片","y":"","image":"echo03.jpg","video":"echo03.mp4","portrait":true,"film":1,"side":"b"},{"id":"cg-echo-calendar","k":"cg","t":"春招发布日历","by":"图文","y":"","image":"echo-calendar.png","portrait":false,"film":0,"side":"b"},{"id":"cg-echo-growth","k":"cg","t":"半年涨粉记录","by":"图文","y":"","image":"echo-growth.png","portrait":false,"film":0,"side":"b"},{"id":"cg-echo-path","k":"cg","t":"教练咨询路径","by":"图文","y":"","image":"echo-path.png","portrait":false,"film":0,"side":"b"},{"id":"writing-topics","k":"writing","t":"家居选题库","by":"选题手记","y":"2026","image":"topics.jpg","portrait":false,"film":0,"side":"a"},{"id":"writing-questions","k":"writing","t":"个人 IP 的第一组问题","by":"手记节选","y":"2026","image":"questions.jpg","portrait":false,"film":0,"side":"a"},{"id":"writing-hands","k":"writing","t":"手部特写","by":"图文","y":"","image":"hands.png","portrait":false,"film":0,"side":"b"},{"id":"writing-scenes","k":"writing","t":"无字分镜","by":"图文","y":"","image":"scenes.jpg","portrait":false,"film":0,"side":"b"},{"id":"writing-cuts","k":"writing","t":"剪辑参考","by":"图文","y":"","image":"cuts.jpg","portrait":false,"film":0,"side":"b"},{"id":"writing-shots","k":"writing","t":"设计参考","by":"图文","y":"","image":"shots.jpg","portrait":false,"film":0,"side":"b"},{"id":"writing-archive","k":"writing","t":"资料索引","by":"图文","y":"","image":"archive.jpg","portrait":false,"film":0,"side":"b"},{"id":"code-frame","k":"code","t":"帧间 Frameflow","by":"产品宣传片","y":"2026","image":"frame.jpg","video":"frame.mp4","portrait":false,"film":1,"side":"a"},{"id":"code-ruju","k":"code","t":"入局","by":"产品宣传片","y":"2026","image":"ruju.jpg","video":"ruju.mp4","portrait":false,"film":1,"side":"a"},{"id":"code-radar","k":"code","t":"灵感雷达","by":"产品宣传片","y":"2026","image":"radar.jpg","video":"radar.mp4","portrait":false,"film":1,"side":"a"},{"id":"code-white","k":"code","t":"点线白板","by":"产品宣传片","y":"2026","image":"white.jpg","video":"white.mp4","portrait":false,"film":1,"side":"a"},{"id":"code-data","k":"code","t":"AI 数据分析师","by":"产品宣传片","y":"2026","image":"data.jpg","video":"data.mp4","portrait":false,"film":1,"side":"a"},{"id":"code-press","k":"code","t":"公众号排版","by":"产品宣传片","y":"2026","image":"press.jpg","video":"press.mp4","portrait":false,"film":1,"side":"a"},{"id":"code-frameboard","k":"code","t":"帧间的分镜与发布页","by":"界面截图","y":"","image":"frameboard.webp","portrait":false,"film":0,"side":"b"},{"id":"code-plan","k":"code","t":"开拍前，列一份计划","by":"图文","y":"","image":"plan.webp","portrait":false,"film":0,"side":"b"},{"id":"code-whiteboard","k":"code","t":"拍摄时，调整镜头顺序","by":"图文","y":"","image":"whiteboard.webp","portrait":false,"film":0,"side":"b"},{"id":"code-publisher","k":"code","t":"发布前，检查手机排版","by":"图文","y":"","image":"publisher.webp","portrait":false,"film":0,"side":"b"},{"id":"code-insight","k":"code","t":"发布后，对照数据","by":"图文","y":"","image":"insight.webp","portrait":false,"film":0,"side":"b"},{"id":"brand-window","k":"brand","t":"窗前","by":"空间建模 · 交互漫游","y":"2026","image":"window.jpg","video":"window.mp4","portrait":false,"film":1,"side":"a"},{"id":"brand-silence","k":"brand","t":"世界静音","by":"产品建模 · 概念短片","y":"2026","image":"camera-hero.webp","video":"silence.mp4","portrait":false,"film":1,"side":"a"},{"id":"brand-room-plan","k":"brand","t":"全屋轴测","by":"建模细节","y":"","image":"room-plan.webp","portrait":false,"film":0,"side":"b"},{"id":"brand-room-layers","k":"brand","t":"分层结构","by":"建模细节","y":"","image":"room-layers.webp","portrait":false,"film":0,"side":"b"},{"id":"brand-room-table","k":"brand","t":"画案拆解","by":"建模细节","y":"","image":"room-table.webp","portrait":false,"film":0,"side":"b"},{"id":"brand-room-cane","k":"brand","t":"藤编与纱帘","by":"建模细节","y":"","image":"room-cane.webp","portrait":false,"film":0,"side":"b"},{"id":"brand-room-wood","k":"brand","t":"旧木茶案","by":"建模细节","y":"","image":"room-wood.webp","portrait":false,"film":0,"side":"b"},{"id":"brand-room-seat","k":"brand","t":"坐垫褶皱","by":"建模细节","y":"","image":"room-seat.webp","portrait":false,"film":0,"side":"b"},{"id":"brand-camera-controls","k":"brand","t":"机顶拨盘","by":"建模细节","y":"","image":"camera-controls.webp","portrait":false,"film":0,"side":"b"},{"id":"brand-camera-optics","k":"brand","t":"镜片镀膜","by":"建模细节","y":"","image":"camera-optics.webp","portrait":false,"film":0,"side":"b"},{"id":"brand-detail","k":"brand","t":"机身与镜组","by":"拆解特写","y":"","image":"detail.jpg","video":"detail.mp4","portrait":false,"film":1,"side":"b"},{"id":"brand-wave","k":"brand","t":"01　海浪","by":"原片截帧","y":"","image":"wave.jpg","portrait":false,"film":0,"side":"b"},{"id":"brand-glass","k":"brand","t":"02　镜中世界","by":"原片截帧","y":"","image":"glass.jpg","portrait":false,"film":0,"side":"b"},{"id":"brand-body","k":"brand","t":"03　展开","by":"原片截帧","y":"","image":"body.jpg","portrait":false,"film":0,"side":"b"},{"id":"brand-final","k":"brand","t":"04　归位","by":"原片截帧","y":"","image":"final.jpg","portrait":false,"film":0,"side":"b"}]},_o=Ao.pieces
+  Ao={"tapes":[{"id":"motion","t":"吴先生的家居艺术","en":"Mr. Wu’s Home","short":"吴先生","date":"2025.07 — 2026.07","field":"设计师自宅实拍","role":"选题策划、脚本、跟拍和直播场控","result":"14 条作品，累计播放 180 万+","n":1,"y":"2026","v":"motion-reset"},{"id":"product","t":"陆羊说家居","en":"Home with Lu Yang","short":"陆羊","date":"2025.07 — 2026.07","field":"家具评测与探厂","role":"栏目策划、脚本、拍摄剪辑和数据复盘","result":"61 条作品，累计播放 120 万+","n":2,"y":"2026","v":"product-p25"},{"id":"cg","t":"职场教练 Echo","en":"Career Coach Echo","short":"Echo","date":"2024.06 — 2025.06","field":"模拟面试与逐字跟练","role":"选题策划、口播脚本和拍摄剪辑","result":"半年净增粉丝 8 万+","n":3,"y":"2025","v":"cg-echo01"},{"id":"writing","t":"创作手记","en":"Field Notes","short":"手记","date":"2026","field":"家居内容策划","role":"选题研究、分镜设计、素材整理","result":"","n":4,"y":"2026","v":"writing-topics"},{"id":"code","t":"AI 创作工具","en":"AI Tools","short":"AI 工具","date":"2026","field":"独立开发","role":"产品设计、开发、演示短片","result":"","n":5,"y":"2026","v":"code-frame"},{"id":"brand","t":"影像实验室","en":"Film Lab","short":"影像实验","date":"2026","field":"AI 影像与三维建模","role":"短片编导、AI 视频生成、声音克隆、数字人制作、三维建模与交互","result":"","n":6,"y":"2026","v":"brand-window"}],"pieces":[{"id":"motion-reset","k":"motion","t":"餐桌清零法则","by":"抖音原片","y":"2026","image":"reset.jpg","video":"reset.mp4","portrait":true,"film":1,"side":"a"},{"id":"motion-p26","k":"motion","t":"一口气了解 9 种面料","by":"小红书截图","y":"","image":"p26.jpg","portrait":true,"film":0,"side":"a"},{"id":"motion-bloom","k":"motion","t":"瓶花手记","by":"剪辑练习","y":"","image":"bloom.jpg","video":"bloom.mp4","portrait":true,"film":1,"side":"a"},{"id":"motion-review0","k":"motion","t":"餐桌清零法则","by":"图文","y":"","image":"review0.jpg","portrait":false,"film":0,"side":"b"},{"id":"motion-review2","k":"motion","t":"一口气了解 9 种面料","by":"图文","y":"","image":"review2.jpg","portrait":false,"film":0,"side":"b"},{"id":"motion-board3","k":"motion","t":"直播记录","by":"图文","y":"","image":"board3.png","portrait":false,"film":0,"side":"b"},{"id":"product-p25","k":"product","t":"沙发从夯到拉","by":"抖音发布截图","y":"2026","image":"p25.jpg","portrait":true,"film":0,"side":"a"},{"id":"product-p24","k":"product","t":"十大弧形沙发排行榜","by":"抖音截图","y":"2026","image":"p24.jpg","portrait":true,"film":0,"side":"a"},{"id":"product-review1","k":"product","t":"好看的沙发，坐着硬，还能排第一吗？","by":"图文","y":"","image":"review1.jpg","portrait":false,"film":0,"side":"b"},{"id":"product-review3","k":"product","t":"八条作品的收藏对比","by":"图文","y":"","image":"review3.jpg","portrait":false,"film":0,"side":"b"},{"id":"product-pitch","k":"product","t":"选题库里的第一镜","by":"图文","y":"","image":"pitch.jpg","portrait":false,"film":0,"side":"b"},{"id":"cg-echo01","k":"cg","t":"高难度面试技巧","by":"抖音原片","y":"2025","image":"echo01.jpg","video":"echo01.mp4","portrait":true,"film":1,"side":"a"},{"id":"cg-echo05","k":"cg","t":"校招自我介绍","by":"抖音原片","y":"2025","image":"echo05.jpg","video":"echo05.mp4","portrait":true,"film":1,"side":"a"},{"id":"cg-echo03","k":"cg","t":"还有其他 Offer 吗？","by":"抖音原片","y":"2025","image":"echo03.jpg","video":"echo03.mp4","portrait":true,"film":1,"side":"a"},{"id":"cg-echo06","k":"cg","t":"示范回答","by":"抖音原片","y":"2024","image":"echo06.jpg","video":"echo06.mp4","portrait":true,"film":1,"side":"b"},{"id":"cg-echo07","k":"cg","t":"拆解意图","by":"抖音原片","y":"2025","image":"echo07.jpg","video":"echo07.mp4","portrait":true,"film":1,"side":"b"},{"id":"cg-practice","k":"cg","t":"现场跟练","by":"抖音原片","y":"","image":"echo03.jpg","video":"echo03.mp4","portrait":true,"film":1,"side":"b"},{"id":"cg-echo-calendar","k":"cg","t":"春招发布日历","by":"图文","y":"","image":"echo-calendar.png","portrait":false,"film":0,"side":"b"},{"id":"cg-echo-growth","k":"cg","t":"半年涨粉记录","by":"图文","y":"","image":"echo-growth.png","portrait":false,"film":0,"side":"b"},{"id":"cg-echo-path","k":"cg","t":"教练咨询路径","by":"图文","y":"","image":"echo-path.png","portrait":false,"film":0,"side":"b"},{"id":"writing-topics","k":"writing","t":"家居选题库","by":"选题手记","y":"2026","image":"topics.jpg","portrait":false,"film":0,"side":"a"},{"id":"writing-questions","k":"writing","t":"个人 IP 的第一组问题","by":"手记节选","y":"2026","image":"questions.jpg","portrait":false,"film":0,"side":"a"},{"id":"writing-hands","k":"writing","t":"手部特写","by":"图文","y":"","image":"hands.png","portrait":false,"film":0,"side":"b"},{"id":"writing-scenes","k":"writing","t":"无字分镜","by":"图文","y":"","image":"scenes.jpg","portrait":false,"film":0,"side":"b"},{"id":"writing-cuts","k":"writing","t":"剪辑参考","by":"图文","y":"","image":"cuts.jpg","portrait":false,"film":0,"side":"b"},{"id":"writing-shots","k":"writing","t":"设计参考","by":"图文","y":"","image":"shots.jpg","portrait":false,"film":0,"side":"b"},{"id":"writing-archive","k":"writing","t":"资料索引","by":"图文","y":"","image":"archive.jpg","portrait":false,"film":0,"side":"b"},{"id":"code-frame","k":"code","t":"帧间 Frameflow","by":"产品宣传片","y":"2026","image":"frame.jpg","video":"frame.mp4","portrait":false,"film":1,"side":"a"},{"id":"code-ruju","k":"code","t":"入局","by":"产品宣传片","y":"2026","image":"ruju.jpg","video":"ruju.mp4","portrait":false,"film":1,"side":"a"},{"id":"code-radar","k":"code","t":"灵感雷达","by":"产品宣传片","y":"2026","image":"radar.jpg","video":"radar.mp4","portrait":false,"film":1,"side":"a"},{"id":"code-white","k":"code","t":"点线白板","by":"产品宣传片","y":"2026","image":"white.jpg","video":"white.mp4","portrait":false,"film":1,"side":"a"},{"id":"code-data","k":"code","t":"AI 数据分析师","by":"产品宣传片","y":"2026","image":"data.jpg","video":"data.mp4","portrait":false,"film":1,"side":"a"},{"id":"code-press","k":"code","t":"公众号排版","by":"产品宣传片","y":"2026","image":"press.jpg","video":"press.mp4","portrait":false,"film":1,"side":"a"},{"id":"code-frameboard","k":"code","t":"帧间的分镜与发布页","by":"界面截图","y":"","image":"frameboard.webp","portrait":false,"film":0,"side":"b"},{"id":"code-plan","k":"code","t":"开拍前，列一份计划","by":"图文","y":"","image":"plan.webp","portrait":false,"film":0,"side":"b"},{"id":"code-whiteboard","k":"code","t":"拍摄时，调整镜头顺序","by":"图文","y":"","image":"whiteboard.webp","portrait":false,"film":0,"side":"b"},{"id":"code-publisher","k":"code","t":"发布前，检查手机排版","by":"图文","y":"","image":"publisher.webp","portrait":false,"film":0,"side":"b"},{"id":"code-insight","k":"code","t":"发布后，对照数据","by":"图文","y":"","image":"insight.webp","portrait":false,"film":0,"side":"b"},{"id":"brand-window","k":"brand","t":"窗前","by":"空间建模 · 交互漫游","y":"2026","image":"window.jpg","video":"window.mp4","portrait":false,"film":1,"side":"a"},{"id":"brand-silence","k":"brand","t":"世界静音","by":"产品建模 · 概念短片","y":"2026","image":"camera-hero.webp","video":"silence.mp4","portrait":false,"film":1,"side":"a"},{"id":"brand-room-plan","k":"brand","t":"全屋轴测","by":"建模细节","y":"","image":"room-plan.webp","portrait":false,"film":0,"side":"b"},{"id":"brand-room-layers","k":"brand","t":"分层结构","by":"建模细节","y":"","image":"room-layers.webp","portrait":false,"film":0,"side":"b"},{"id":"brand-room-table","k":"brand","t":"画案拆解","by":"建模细节","y":"","image":"room-table.webp","portrait":false,"film":0,"side":"b"},{"id":"brand-room-cane","k":"brand","t":"藤编与纱帘","by":"建模细节","y":"","image":"room-cane.webp","portrait":false,"film":0,"side":"b"},{"id":"brand-room-wood","k":"brand","t":"旧木茶案","by":"建模细节","y":"","image":"room-wood.webp","portrait":false,"film":0,"side":"b"},{"id":"brand-room-seat","k":"brand","t":"坐垫褶皱","by":"建模细节","y":"","image":"room-seat.webp","portrait":false,"film":0,"side":"b"},{"id":"brand-camera-controls","k":"brand","t":"机顶拨盘","by":"建模细节","y":"","image":"camera-controls.webp","portrait":false,"film":0,"side":"b"},{"id":"brand-camera-optics","k":"brand","t":"镜片镀膜","by":"建模细节","y":"","image":"camera-optics.webp","portrait":false,"film":0,"side":"b"},{"id":"brand-detail","k":"brand","t":"机身与镜组","by":"拆解特写","y":"","image":"detail.jpg","video":"detail.mp4","portrait":false,"film":1,"side":"b"},{"id":"brand-wave","k":"brand","t":"01　海浪","by":"原片截帧","y":"","image":"wave.jpg","portrait":false,"film":0,"side":"b"},{"id":"brand-glass","k":"brand","t":"02　镜中世界","by":"原片截帧","y":"","image":"glass.jpg","portrait":false,"film":0,"side":"b"},{"id":"brand-body","k":"brand","t":"03　展开","by":"原片截帧","y":"","image":"body.jpg","portrait":false,"film":0,"side":"b"},{"id":"brand-final","k":"brand","t":"04　归位","by":"原片截帧","y":"","image":"final.jpg","portrait":false,"film":0,"side":"b"}]},_o=Ao.pieces
   var I = matchMedia("(prefers-reduced-motion:reduce)").matches, j = (e, t = 0, o = 1) => Math.min(o, Math.max(t, e)), Oe = (e, t, o) => e + (t - e) * o, Jo = (e, t, o) => (o = j((o - e) / (t - e)), o * o * (3 - 2 * o));
 // Each cassette keeps one track on both sides. Use the audio clock to loop the
 // decoded score without a timer or a second player at the seam.
@@ -176,7 +176,8 @@ function ms(){
  let key='',requested=false,muted=false,sleeping=false,duck=false
  let volume=.7,tone=1,ctx,filter,meter,bins,master,source=null
  let pos=0,started=0,fileMode=false,revision=0
- const modals=()=>document.getElementById('big').open||document.getElementById('cutbook').open||document.getElementById('lab-tour').open
+ let solo=null
+ const modals=()=>!!solo||document.getElementById('big').open||document.getElementById('cutbook').open||document.getElementById('lab-tour').open
  const allowed=()=>key&&requested&&!sleeping&&!muted&&!modals()
  const cursor=()=>source&&ctx?(pos+Math.max(0,ctx.currentTime-started))%source.node.buffer.duration:pos
  function warm(){
@@ -226,6 +227,7 @@ function ms(){
  function sync(){
    const seq=++revision
    const clip=document.querySelector('#big .fr:last-child video')
+   if(solo){solo.muted=muted;solo.volume=volume}
    if(clip){clip.muted=muted;clip.volume=volume}
    if(ctx){
      filter.frequency.setTargetAtTime(500*2**(tone*5),ctx.currentTime,.04)
@@ -273,6 +275,7 @@ function ms(){
    key=''
  }
  return {
+   solo(track){solo=track;sync()},
    warm(){},prepare,
    play(k){
      if(!tracks[k])return
@@ -294,6 +297,7 @@ function ms(){
        level:this.level()}
    },
    level(){
+     if(solo)return solo.muted?0:solo._peak||0
      if(!meter||!source)return 0
      meter.getByteFrequencyData(bins)
      return Math.min(1,bins.slice(0,7).reduce((s,v)=>s+v,0)/1428)
@@ -381,7 +385,8 @@ function ms(){
     const k=de()&&Wt(), section=k&&gt(k)
     const chosen=k==='code'&&!yo ? promos.current() : null
     const blocked=!k||Ne||document.hidden||c('big').open||c('cutbook').open||c('lab-tour').open
-    const run=blocked?null:chosen||(!I&&ei.find(v=>v._in&&section.contains(v)&&!v.closest('[hidden]')))
+    labSession?.check(k,blocked)
+    const run=blocked?null:k==="brand"?labSession?.preview():chosen||(!I&&ei.find(v=>v._in&&section.contains(v)&&!v.closest('[hidden]')))
     for(const video of ei){
       if(video!==run){if(!video.paused)video.pause();continue}
       video.muted=true
@@ -723,9 +728,10 @@ function ms(){
   var Mt=null;
   function Wt(){return pe.tape || Fe[0]}
   function readerGallery(button){
+    if(button.closest('[data-reel]'))return button.closest('[data-reel]').querySelectorAll('button.m')
     const profiles=button.closest('.profiles')
     return profiles ? profiles.querySelectorAll('button.profile')
-      : button.closest('[data-side]').querySelectorAll('button.m:not(.profile)')
+      : button.closest('[data-side]').querySelectorAll('button.m:not(.profile):not([data-reel] *)')
   }
   function readerPosition(){
     if(!de())return
@@ -753,6 +759,7 @@ function ms(){
     U.scrollTop=As=0
     mt=true
     pa(k)
+    labSession?.enter(k,side,target)
     promos.enter(k,side,target,keep)
     St()
     readerPosition()
@@ -762,6 +769,7 @@ function ms(){
         if(!de()||!current.contains(target)||current.hidden)return
         const pad=current.querySelector('.tapehead').offsetHeight+22
         U.scrollTop=Math.max(0,target.getBoundingClientRect().top-current.getBoundingClientRect().top-pad)
+        if(k==='brand')labSession.arrive(target)
       })
     }
   }
@@ -809,7 +817,7 @@ function ms(){
     const side=flip||turn
     if(U.dataset.face===side)return
     W.click(.2,760)
-    readerShow(Wt(),side)
+    readerShow(Wt(),side,Wt()==="brand"&&!turn ? labSession.pair(side) : null)
     if(turn)gt(Wt()).querySelector('[data-flip="'+side+'"]').focus({preventScroll:true})
   })
   addEventListener('resize',readerPosition)
@@ -951,8 +959,9 @@ function ms(){
   }
   c("tch").onclick = () => No(c("toc").inert);
   addEventListener("pointerdown", (e) => e.target.closest?.("#toc,#tch") || No(0));
-  var Ci = is(c("big"), { calm: I, say: Ln, skel: Sn, change: Sl, moved: (e) => Dt || Ei(e), link: (e) => location.href.split("#")[0]+"#"+ni(e), by: (e) => e.dataset.by || to[ni(e)].by, drawn: tr, reach: (e) => {
+  var Ci = is(c("big"), { calm: I, say: Ln, skel: Sn, change: Sl, moved: (e) => Dt || Ei(e), link: (e) => location.href.split("#")[0]+"#"+ni(e), by: (e) => e.dataset.by || to[ni(e)]?.by, drawn: tr, reach: (e) => {
     const t=e.closest("li"), frame=t.getBoundingClientRect(), top=U.getBoundingClientRect().top
+    if(t.id==="p-brand-prime")labSession.show("final")
     if(e.classList.contains("profile") || promos.reach(t))return
     if(frame.top<top+64||frame.bottom>innerHeight-74){
       if(b)it(true)
@@ -1156,13 +1165,13 @@ function ms(){
   }, "stk:music":()=>[se("p","","六卷磁带，A 面看作品，B 面看幕后。")],"stk:films":()=>[se("p","","从家居短片、职场口播到 AI 工具，我把策划、拍摄和剪辑放进同一个作品集。")],"stk:name":()=>[se("p","","我是张元通，短视频编导。打开个人简历查看工作经历。")], "stk:facts": () => [se("p", "", $n[vn][1])] }, zl = () => {
     let e = We[$e].work, t = se("img", "ci");
     return t.decoding = "sync", t.src = Za(e), Us.has(Za(e)) || Sn(t), [0, 1, -1].forEach((o) => We[$e + o] && gl(We[$e + o].work)), t.width = 1600, t.height = 900, t.alt = "", t;
-  }, Ol = { spk: () => [ds, "#ff5a1f"], charm: () => ["联系张元通", "#ff5a1f"], "stk:music": () => ["作品", "#1c45c9", "l"], "stk:films": () => ["Film · Design · AI", "#c62d14", "l"], "stk:name": () => ["ZYT 07", "#2a2a2e", "l"], "stk:facts": () => [$n[vn][0], "#f3b81f"], dial: () => {
+  }, Ol = { spk: () => [ds, "#ff5a1f"], charm: () => ["联系张元通", "#ff5a1f"], "stk:music": () => ["作品", "#1c45c9", "l"], "stk:films": () => ["Film · Design · AI", "#c62d14", "l"], "stk:name": () => ["ZYT 08", "#2a2a2e", "l"], "stk:facts": () => [$n[vn][0], "#f3b81f"], dial: () => {
     let e = We[$e];
     return [Mn[e.tape] + ", " + e.y, jo[e.tape], ba[e.tape]];
   } }, Wl = (e) => {
     let [t, o, n] = Ol[e](), s = se("div", "cs"), l = se("div", "cw " + e.split(":")[0]);
     return s.style.background = o, s.style.color = n ? "#f8f7f3" : "#17171a", s.append(se("b", "", t), se("span", "", "07")), l.append(...va[e]()), [e === "dial" ? zl() : Il[e.replace("stk:", "")](), s, l];
-  }, br = { handle: "Take the boombox apart", spk: "Local time and music", charm: "联系张元通", dial: "Find a work by year", "stk:music": "Sticker: music", "stk:films": "Sticker: hiphop, kpop, sci-fi", "stk:name": "Sticker: ZYT 07", "stk:facts": "Sticker: side A" }, Rl = { music: "LP", films: `SCI
+  }, br = { handle: "Take the boombox apart", spk: "Local time and music", charm: "联系张元通", dial: "Find a work by year", "stk:music": "Sticker: music", "stk:films": "Sticker: hiphop, kpop, sci-fi", "stk:name": "Sticker: ZYT 08", "stk:facts": "Sticker: side A" }, Rl = { music: "LP", films: `SCI
 FI`, name: "ZYT", facts: "A" };
   function kr(e = 0) {
     let [t, o, n, s] = gn(v.k);
@@ -1807,7 +1816,7 @@ float a=b*.13+rimL*.5;gl_FragColor=vec4(vec3(1.),min(a,.7)*in1);
       for (let ne of [fe.a, fe.b, fe.g]) ne.value.set(jo[Yt]);
       fe.t.value = 99, Nn(O, { x: -0.55, y: 1.72, z: 0, a: 0.42, e: 0.13, o: 0.06, w: 0, h: 7.1, lens: Xi * 1.2 }, a, i), O.updateMatrixWorld(), Aa(a, i, a * 0.5, i * 0.7, a * 0.74, 0.8), ze.updateMatrixWorld(true), z.shadowMap.needsUpdate = true, z.setScissorTest(false), z.setViewport(0, 0, a, i), z.clear(), z.render(oe, O);
       let Y = d.getContext("2d");
-      return Y.drawImage(ke, 0, 0, a, i), Y.fillStyle = ba[Yt] ? "#f8f7f3" : "#17171a", Y.font = '500 34px Geist,"Geist Fallback",sans-serif', Y.textBaseline = "alphabetic", Y.fillText("ZYT 07", 56, 84), Y.textAlign = "right", Y.fillText("07G", a - 56, 84), pt = L, ht = h, [fe.a, fe.b, fe.g].forEach((ne, be) => ne.value.copy(P[be])), fe.t.value = $, O.copy(g), z.setPixelRatio(u), z.setSize(p.x, p.y, false), qt = Gt = "", d;
+      return Y.drawImage(ke, 0, 0, a, i), Y.fillStyle = ba[Yt] ? "#f8f7f3" : "#17171a", Y.font = '500 34px Geist,"Geist Fallback",sans-serif', Y.textBaseline = "alphabetic", Y.fillText("ZYT 08", 56, 84), Y.textAlign = "right", Y.fillText("07G", a - 56, 84), pt = L, ht = h, [fe.a, fe.b, fe.g].forEach((ne, be) => ne.value.copy(P[be])), fe.t.value = $, O.copy(g), z.setPixelRatio(u), z.setSize(p.x, p.y, false), qt = Gt = "", d;
     };
     function Nr(a) {
       b && Rt && !Re && zn < 2 && (zn += a);
@@ -2137,7 +2146,7 @@ float a=b*.13+rimL*.5;gl_FragColor=vec4(vec3(1.),min(a,.7)*in1);
   let zh=true
   function language(){
     zh=!zh
-    intro.innerHTML=zh?chinese:'Yuantong Zhang<span>Video Director / IP Strategy</span><small>I tell stories about homes and careers,<br>and build AI tools for creators.</small>'
+    intro.innerHTML=zh?chinese:'Yuantong Zhang<span>Video Director / IP Strategy</span><small>I tell stories about homes and careers,<br>make short films with AI and build creative tools.</small>'
     intro.lang=zh?'zh-CN':'en'
     langs.forEach(btn=>{
       btn.textContent=zh?'EN':'中文'
@@ -2410,6 +2419,241 @@ float a=b*.13+rimL*.5;gl_FragColor=vec4(vec3(1.),min(a,.7)*in1);
  modal.addEventListener('close',()=>{if(!modal.open){stop();W.duck(false);St()}})
  addEventListener('hashchange',()=>{if(modal.open)modal.close()})
 })()
+
+  var labSession=(()=>{
+    const root=c('s-brand'),head=root.querySelector('.tapehead')
+    const query=selector=>[...root.querySelectorAll(selector)]
+    const entries={
+      a:['lab-film','lab-voices','lab-avatar','p-brand-window','p-brand-silence'].map(c),
+      b:['lab-film-b','lab-voices-b','lab-avatar-b','lab-room','lab-camera'].map(c)
+    }
+    const nav=query('[data-track]'),headers=query('[data-show]'),takes=query('[data-take]')
+    const scenes=query('[data-shot]'),raw=c('lab-raw').querySelector('video')
+    const previews=query('#brand-a video')
+    const waves={"explain": {"values": [3, 3, 3, 4, 4, 20, 56, 51, 27, 29, 65, 80, 39, 29, 21, 30, 42, 61, 39, 32, 38, 28, 24, 58, 74, 34, 25, 22, 41, 52, 43, 26, 24, 53, 45, 35, 44, 48, 51, 32, 23, 26, 21, 21, 22, 35, 28, 18, 11, 6, 5, 4, 4, 4, 3, 4, 15, 33, 18, 36, 54, 47, 27, 51, 57, 54, 35, 25, 39, 49, 24, 17, 11, 8, 6, 4, 4, 4, 3, 3, 4, 4, 4, 35, 33, 34, 44, 25, 31, 48, 49, 42, 56, 52, 21, 37, 31, 28, 17, 14, 16, 41, 46, 26, 21, 11, 8, 6, 4, 4, 3, 3, 4, 5, 27, 25, 23, 45, 24, 21, 38, 60, 35, 19, 18, 42, 37, 48, 47, 21, 15, 20, 28, 27, 30, 28, 25, 12, 10, 6, 4, 4, 3, 3], "duration": 6.0}, "ask": {"values": [3, 4, 4, 4, 3, 3, 45, 43, 47, 28, 16, 20, 49, 80, 65, 40, 33, 20, 47, 71, 74, 56, 51, 38, 50, 44, 20, 29, 77, 59, 34, 22, 62, 77, 73, 36, 60, 68, 59, 29, 25, 28, 31, 19, 18, 20, 57, 50, 27, 15, 11, 8, 5, 4, 4, 33, 30, 18, 15, 56, 46, 24, 41, 53, 55, 45, 26, 19, 43, 32, 19, 11, 8, 5, 5, 4, 5, 4, 4, 4, 48, 56, 46, 57, 71, 41, 57, 68, 25, 56, 26, 22, 48, 31, 32, 17, 17, 21, 35, 40, 43, 20, 15, 9, 7, 5, 4, 4, 4, 12, 45, 38, 29, 29, 47, 26, 23, 35, 55, 31, 20, 18, 43, 44, 55, 43, 16, 13, 28, 38, 40, 40, 34, 24, 15, 9, 5, 5, 5, 4, 4, 4, 4, 3], "duration": 6.3}, "prime": {"values": [6, 74, 58, 56, 68, 59, 59, 32, 30, 9, 53, 61, 44, 6, 34, 57, 61, 44, 31, 6, 43, 57, 56, 39, 16, 3, 50, 50, 44, 74, 61, 59, 47, 46, 57, 38, 32, 68, 56, 38, 48, 11, 50, 63, 51, 57, 65, 49, 58, 23, 6, 52, 80, 47, 48, 42, 12, 12, 53, 67, 62, 41, 30, 5, 9, 57, 69, 49, 26, 7, 41, 54, 66, 67, 47, 45, 52, 65, 50, 52, 12, 8, 69, 53, 56, 51, 68, 65, 55, 42, 21, 5, 3, 3, 59, 68, 80, 63, 38, 61, 51, 8, 6, 5, 19, 43, 65, 79, 55, 30, 6, 43, 44, 49, 45, 48, 39, 6, 45, 67, 43, 41, 16, 4, 3, 62, 48, 54, 70, 66, 64, 53, 7, 55, 60, 49, 65, 49, 48, 42, 36, 14, 5, 3], "duration": 34.16}},captions=[[0.0, "把质数一个个标在纸上，你会发现"], [3.36, "有的挨得很近，有的却隔了好远"], [6.24, "比如11和13，中间只隔着一个12"], [9.88, "可你从23接着往后数"], [12.08, "一直要数到29，才碰到下一个质数"], [15.32, "现在换个问法"], [16.64, "给你一个很大的数，你能估出"], [19.36, "比它小的质数一共有多少个吗？"], [22.28, "数学家有办法估算"], [24.8, "可估出来的数，跟实际数出来的"], [28.0, "总会有点差别"], [29.6, "这个偏差到底能有多大？"], [31.56, "这才是我们今天想弄明白的问题"]]
+    const onLab=()=>de()&&Wt()==='brand'&&!root.hidden
+    const activeEntries=()=>entries[U.dataset.face]||entries.a
+    const clock=t=>'00:'+String(Math.floor(t)).padStart(2,'0')
+    const visible=(el,top,bottom)=>{
+      let box=el.getBoundingClientRect()
+      return Math.max(0,Math.min(bottom,box.bottom)-Math.max(top,box.top))/Math.max(1,Math.min(box.height,bottom-top))
+    }
+    let current=0,raf=0,chosen=null,mode='final',manualRaw=null,lock=null
+    let speaking=null,animation=0,revision=0
+    const sound=new Audio()
+    sound.preload='none'
+    function render(meter,time){
+      const end=waves[meter.key].duration
+      let ratio=Math.min(1,Math.max(0,time/end))
+      meter.wave.style.setProperty('--progress',(100*ratio).toFixed(3)+'%')
+      meter.input.value=time
+      const v=clock(time)
+      if(meter.reading.textContent!==v){
+        meter.reading.textContent=v
+        meter.input.setAttribute('aria-valuetext',v+' / '+clock(end))
+      }
+      if(meter.key==='prime'){
+        const line=captions.findLast(row=>row[0]<=time)?.[1]||captions[0][1]
+        if(c('lab-line').textContent!==line)c('lab-line').textContent=line
+      }
+      if(speaking===meter)sound._peak=waves[meter.key].values[Math.min(143,Math.floor(ratio*144))]/80
+    }
+    function setRecording(meter,name){
+      meter.key=name
+      const data=waves[name]
+      meter.input.max=data.duration
+      meter.el.querySelector('.lab-elapsed span').textContent=clock(data.duration)
+      const path=data.values.map((h,i)=>'M'+(i*4+.65)+' '+(42-h/2)+'h2.7v'+h+'h-2.7Z').join('')
+      meter.wave.querySelectorAll('path').forEach(p=>p.setAttribute('d',path))
+      meter.reading.textContent=''
+      render(meter,0)
+    }
+    function makeMeter(id,key,label){
+      const el=c(id)
+      const meter={el,label,wave:el.querySelector('.lab-wave'),input:el.querySelector('input'),toggle:el.querySelector('button'),reading:el.querySelector('.lab-elapsed b')}
+      meter.toggle.onclick=()=>speaking===meter?silence():listen(meter)
+      meter.input.oninput=()=>{
+        const when=+meter.input.value
+        if(speaking===meter)sound.currentTime=when
+        render(meter,when)
+      }
+      setRecording(meter,key)
+      return meter
+    }
+    const sample=makeMeter('lab-sample','explain','试听'),dub=makeMeter('lab-narration','prime','完整配音')
+    function silence(){
+      if(!speaking)return
+      const last=speaking
+      ++revision
+      speaking=null
+      sound.pause()
+      cancelAnimationFrame(animation)
+      last.el.classList.remove('running')
+      last.toggle.setAttribute('aria-label','播放'+last.label)
+      W.solo(null)
+      schedule()
+    }
+    function tick(){
+      if(!speaking)return
+      render(speaking,sound.currentTime)
+      animation=requestAnimationFrame(tick)
+    }
+    function listen(meter){
+      silence()
+      const id=++revision
+      if(Ne)ur()
+      if(W.mute)ya()
+      let t=+meter.input.value
+      if(t>=(waves[meter.key].duration-.04))t=0
+      const url=asset('voice-'+meter.key+'.mp3')
+      if(sound.getAttribute('src')!==url)sound.src=url
+      sound.currentTime=t
+      speaking=meter
+      W.solo(sound)
+      meter.el.classList.add('running')
+      meter.toggle.setAttribute('aria-label','暂停'+meter.label)
+      sound.onended=()=>{
+        if(revision!==id)return
+        render(meter,0)
+        silence()
+      }
+      sound.play().catch(()=>{if(revision===id)silence()})
+      tick()
+      schedule()
+    }
+    for(const key of takes)key.onclick=()=>{
+      silence()
+      W.click(.16,640)
+      for(const option of takes)option.setAttribute('aria-pressed',key===option)
+      setRecording(sample,key.dataset.take)
+      listen(sample)
+    }
+    function show(name,action=false){
+      if(mode!==name){
+        silence()
+        manualRaw=null
+        mode=name
+        for(const bt of headers){
+          const selected=bt.dataset.show===name
+          bt.setAttribute('aria-pressed',selected)
+          c('lab-'+bt.dataset.show).hidden=!selected
+        }
+      }
+      if(action){
+        W.click(.14,750)
+        if(name==='dub')listen(dub)
+        if(name==='raw'){
+          if(Ne)ur()
+          manualRaw=true
+        }
+      }
+      update()
+    }
+    for(const bt of headers)bt.onclick=()=>show(bt.dataset.show,true)
+    raw.parentElement.onclick=()=>{
+      if(Ne)ur()
+      manualRaw=raw.paused
+      update()
+    }
+    const markRaw=()=>{
+      raw.parentElement.classList.toggle('running',!raw.paused)
+      raw.parentElement.setAttribute('aria-label',(raw.paused?'播放':'暂停')+'原始形象，无声')
+    }
+    raw.addEventListener('playing',markRaw)
+    raw.addEventListener('pause',markRaw)
+    for(const frame of scenes)frame.onclick=()=>{
+      W.click(.17,880)
+      for(const option of scenes){
+        option.setAttribute('aria-pressed',frame===option)
+        c('lab-shot-'+option.dataset.shot).hidden=frame!==option
+      }
+    }
+    function indicate(index){
+      current=index
+      for(const [i,button] of nav.entries()){
+        if((button.getAttribute('aria-current')==='true')!==(index===i))button.setAttribute('aria-current',index===i)
+      }
+    }
+    function update(){
+      raf=0
+      if(!onLab())return
+      const top=head.getBoundingClientRect().bottom,bottom=Math.min(innerHeight,U.getBoundingClientRect().bottom)
+      const items=activeEntries(),line=top+Math.max(0,(bottom-top)*.26)
+      let idx=items.findLastIndex(item=>item.getBoundingClientRect().top<=line)
+      if(U.scrollTop>3&&U.scrollHeight-U.scrollTop-U.clientHeight<=3)idx=4
+      if(lock){
+        if(Math.abs(U.scrollTop-lock.y)<3)lock.arrived=true
+        else if(lock.arrived||performance.now()>lock.until)lock=null
+        if(lock)idx=lock.index
+      }
+      indicate(Math.max(0,idx))
+      if(speaking&&visible(speaking.el,top,bottom)<.15)silence()
+      let best=.37
+      chosen=null
+      if(!yo&&!speaking){
+        for(const media of previews){
+          if(media.closest('[hidden]')||(I&&media!==raw)||(media===raw&&!(manualRaw??!I)))continue
+          const area=visible(media,top,bottom)
+          if(area>best||(area===best&&area>.37&&items[current].contains(media))){chosen=media;best=area}
+        }
+      }
+      St()
+    }
+    function schedule(){
+      if(!raf&&onLab())raf=requestAnimationFrame(update)
+    }
+    function go(index){
+      const item=activeEntries()[index]
+      W.click(.16,920)
+      if(b)it(true)
+      requestAnimationFrame(()=>{
+        const inset=head.getBoundingClientRect().bottom
+        const y=index===0?0:Math.max(0,U.scrollTop+item.getBoundingClientRect().top-inset-18)
+        lock={index,y:Math.min(y,U.scrollHeight-U.clientHeight),until:performance.now()+1400}
+        indicate(index)
+        U.scrollTo({top:y,behavior:I?'instant':'smooth'})
+        schedule()
+      })
+    }
+    for(const [index,button] of nav.entries())button.onclick=()=>go(index)
+    for(const button of query('[data-lab-return]'))button.onclick=()=>{
+      const idx=+button.dataset.labReturn
+      if(idx===2)show('final')
+      readerShow('brand','a',entries.a[idx])
+      entries.a[idx].querySelector('h3').focus({preventScroll:true})
+    }
+    for(const type of ['wheel','touchstart','keydown','pointerdown'])U.addEventListener(type,()=>{lock=null},{passive:true})
+    U.addEventListener('scroll',schedule,{passive:true})
+    addEventListener('resize',schedule)
+    new ResizeObserver(schedule).observe(root)
+    document.addEventListener('visibilitychange',()=>{if(document.hidden)silence();schedule()})
+    return {
+      pair(side){return current?entries[side][current]:null},
+      arrive(target){
+        const index=activeEntries().findIndex(el=>el===target||el.contains(target))
+        if(index<0)return
+        lock={index,y:U.scrollTop,arrived:true}
+        indicate(index)
+        schedule()
+      },
+      show,
+      preview(){return speaking||yo?null:chosen},
+      check(k,blocked){
+        if(k!=='brand')chosen=null
+        if(speaking&&(k!=='brand'||blocked||yo))silence()
+      },
+      enter(k,side,target){
+        chosen=null
+        silence()
+        if(k!=='brand')return
+        lock=null
+        const idx=entries[side].findIndex(el=>el===target||el.contains(target))
+        indicate(Math.max(0,idx))
+        if(side==='a'&&(!target||target.id==='p-brand-prime'))show('final')
+        schedule()
+      }
+    }
+  })()
 
   Bl().catch((e) => {
     console.warn("The 3D part did not start", e), T = null, Vt = null, Di(), b || (c("still").src = "a/still-4.webp"), re.classList.add("flat"), kn(Tn);
