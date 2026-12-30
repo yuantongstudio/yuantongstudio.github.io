@@ -3,7 +3,7 @@ const asset=(()=>{
  return file=>{
   if(cache.has(file))return cache.get(file)
   const data=document.getElementById('file-'+file)
-  if(!data)return 'assets/'+file
+  if(!data)return 'assets/'+file+((file==='resume.pdf'||file==='resume.png')?'?v=38696a8895':'')
   const b64=data.textContent
   let bytes
   if(Uint8Array.fromBase64)bytes=Uint8Array.fromBase64(b64)
